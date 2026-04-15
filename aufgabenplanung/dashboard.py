@@ -204,8 +204,9 @@ def get_heute_faellige_aufgaben(filters=None):
 
 @frappe.whitelist()
 def get_erledigt_diese_woche(filters=None):
-	start = get_first_day_of_week()
-	end = get_last_day_of_week()
+	today = getdate()
+	start = get_first_day_of_week(today)
+	end = get_last_day_of_week(today)
 	value = _count_tasks(
 		user=frappe.session.user,
 		statuses=(STATUS_ERLEDIGT,),
