@@ -39,6 +39,12 @@ class TestAufgabe(IntegrationTestCase):
 		task.reload()
 		self.assertEqual(task.status, STATUS_ZU_ERLEDIGEN)
 
+	def test_task_name_uses_a_series(self):
+		with self.as_user(self.planer):
+			task = self._make_task(status=STATUS_ZU_ERLEDIGEN)
+
+		self.assertRegex(task.name, r"^A-\d{5}$")
+
 	def test_duplicate_assignees_are_rejected(self):
 		with self.as_user(self.planer):
 			task = frappe.new_doc("Aufgabe")

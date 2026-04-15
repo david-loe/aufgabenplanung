@@ -1,7 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
- "autoname": "hash",
+ "autoname": "field:titel",
  "creation": "2026-04-15 00:00:00",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -40,7 +40,7 @@
  "modified_by": "Administrator",
  "module": "Aufgabenplanung",
  "name": "Einsatzobjekt",
- "naming_rule": "Random",
+ "naming_rule": "By fieldname",
  "owner": "Administrator",
  "permissions": [
   {

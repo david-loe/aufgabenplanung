@@ -1,7 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
- "autoname": "hash",
+ "autoname": "A-.#####",
  "creation": "2026-04-15 00:00:00",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -170,7 +170,7 @@
  "modified_by": "Administrator",
  "module": "Aufgabenplanung",
  "name": "Aufgabe",
- "naming_rule": "Random",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
