@@ -1,0 +1,205 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2026-04-15 00:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "titel",
+  "beschreibung",
+  "section_break_meta",
+  "prioritaet",
+  "status",
+  "column_break_status",
+  "einsatzobjekt",
+  "hauptbearbeiter",
+  "deadline",
+  "section_break_bearbeiter",
+  "bearbeiter",
+  "section_break_audit",
+  "eingereicht_von",
+  "geprueft_von",
+  "column_break_audit",
+  "geprueft_am",
+  "erledigt_am",
+  "section_break_vorlage",
+  "aus_wiederkehrender_aufgabe",
+  "wiederkehrendes_soll_datum",
+  "manuell_erstellt_aus_vorlage"
+ ],
+ "fields": [
+  {
+   "fieldname": "titel",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Titel",
+   "reqd": 1
+  },
+  {
+   "fieldname": "beschreibung",
+   "fieldtype": "Small Text",
+   "label": "Beschreibung"
+  },
+  {
+   "fieldname": "section_break_meta",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "prioritaet",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Priorität",
+   "options": "Niedrig\nMittel\nHoch\nKritisch",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "eingereicht\nzu erledigen\nin arbeit\nerledigt\nabgelehnt\narchiviert",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_status",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "einsatzobjekt",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Einsatzobjekt",
+   "options": "Einsatzobjekt",
+   "reqd": 1
+  },
+  {
+   "fieldname": "hauptbearbeiter",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Hauptbearbeiter",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "deadline",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Deadline"
+  },
+  {
+   "fieldname": "section_break_bearbeiter",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "bearbeiter",
+   "fieldtype": "Table",
+   "label": "Bearbeiter",
+   "options": "Aufgaben Bearbeiter",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_audit",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "eingereicht_von",
+   "fieldtype": "Link",
+   "label": "Eingereicht von",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "geprueft_von",
+   "fieldtype": "Link",
+   "label": "Geprüft von",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_audit",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "geprueft_am",
+   "fieldtype": "Datetime",
+   "label": "Geprüft am",
+   "read_only": 1
+  },
+  {
+   "fieldname": "erledigt_am",
+   "fieldtype": "Datetime",
+   "label": "Erledigt am",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_vorlage",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "aus_wiederkehrender_aufgabe",
+   "fieldtype": "Link",
+   "label": "Aus wiederkehrender Aufgabe",
+   "options": "Wiederkehrende Aufgabe",
+   "read_only": 1
+  },
+  {
+   "fieldname": "wiederkehrendes_soll_datum",
+   "fieldtype": "Date",
+   "label": "Wiederkehrendes Soll-Datum",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "manuell_erstellt_aus_vorlage",
+   "fieldtype": "Check",
+   "label": "Manuell erstellt aus Vorlage",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-15 00:00:00",
+ "modified_by": "Administrator",
+ "module": "Aufgabenplanung",
+ "name": "Aufgabe",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Aufgabenplaner",
+   "write": 1
+  },
+  {
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Aufgabenbearbeiter",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Aufgabeneinreicher"
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

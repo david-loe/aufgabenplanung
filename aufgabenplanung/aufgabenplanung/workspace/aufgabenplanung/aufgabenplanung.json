@@ -1,0 +1,135 @@
+{
+ "app": "aufgabenplanung",
+ "charts": [],
+ "content": "[{\"id\":\"header-start\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Aktionen</b></span>\",\"col\":12}},{\"id\":\"shortcut-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Aufgaben\",\"col\":3}},{\"id\":\"shortcut-2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Neue Aufgabe\",\"col\":3}},{\"id\":\"shortcut-3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Einsatzobjekte\",\"col\":3}},{\"id\":\"shortcut-4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Wiederkehrende Aufgaben\",\"col\":3}},{\"id\":\"header-own\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Meine Kennzahlen</b></span>\",\"col\":12}},{\"id\":\"card-own-1\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Meine offenen Aufgaben\",\"col\":3}},{\"id\":\"card-own-2\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Meine Aufgaben in Arbeit\",\"col\":3}},{\"id\":\"card-own-3\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Meine überfälligen Aufgaben\",\"col\":3}},{\"id\":\"card-own-4\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Meine heute fälligen Aufgaben\",\"col\":3}},{\"id\":\"header-plan\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Planung</b></span>\",\"col\":12}},{\"id\":\"card-plan-1\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Eingereicht\",\"col\":3}},{\"id\":\"card-plan-2\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Zu erledigen\",\"col\":3}},{\"id\":\"card-plan-3\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"In Arbeit\",\"col\":3}},{\"id\":\"card-plan-4\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Überfällig\",\"col\":3}},{\"id\":\"card-plan-5\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Heute fällig\",\"col\":3}},{\"id\":\"card-plan-6\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Erledigt diese Woche\",\"col\":3}},{\"id\":\"card-plan-7\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Aktive wiederkehrende Aufgaben\",\"col\":3}},{\"id\":\"header-lists\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Schnelllisten</b></span>\",\"col\":12}},{\"id\":\"quick-1\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Eingereicht\",\"col\":4}},{\"id\":\"quick-2\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Zu erledigen\",\"col\":4}},{\"id\":\"quick-3\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"In Arbeit\",\"col\":4}},{\"id\":\"quick-4\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Überfällige Aufgaben\",\"col\":4}},{\"id\":\"quick-5\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Heute fällige Aufgaben\",\"col\":4}}]",
+ "creation": "2026-04-15 00:00:00",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "check-square",
+ "is_hidden": 0,
+ "label": "Aufgabenplanung",
+ "links": [],
+ "modified": "2026-04-15 00:00:00",
+ "modified_by": "Administrator",
+ "module": "Aufgabenplanung",
+ "name": "Aufgabenplanung",
+ "number_cards": [
+  {
+   "label": "Meine offenen Aufgaben",
+   "number_card_name": "meine_offenen_aufgaben"
+  },
+  {
+   "label": "Meine Aufgaben in Arbeit",
+   "number_card_name": "meine_aufgaben_in_arbeit"
+  },
+  {
+   "label": "Meine überfälligen Aufgaben",
+   "number_card_name": "meine_ueberfaelligen_aufgaben"
+  },
+  {
+   "label": "Meine heute fälligen Aufgaben",
+   "number_card_name": "meine_heute_faelligen_aufgaben"
+  },
+  {
+   "label": "Eingereicht",
+   "number_card_name": "eingereichte_aufgaben"
+  },
+  {
+   "label": "Zu erledigen",
+   "number_card_name": "zu_erledigende_aufgaben"
+  },
+  {
+   "label": "In Arbeit",
+   "number_card_name": "aufgaben_in_arbeit"
+  },
+  {
+   "label": "Überfällig",
+   "number_card_name": "ueberfaellige_aufgaben"
+  },
+  {
+   "label": "Heute fällig",
+   "number_card_name": "heute_faellige_aufgaben"
+  },
+  {
+   "label": "Erledigt diese Woche",
+   "number_card_name": "erledigt_diese_woche"
+  },
+  {
+   "label": "Aktive wiederkehrende Aufgaben",
+   "number_card_name": "aktive_wiederkehrende_aufgaben"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [
+  {
+   "document_type": "Aufgabe",
+   "label": "Eingereicht",
+   "quick_list_filter": "[[\"Aufgabe\",\"status\",\"=\",\"eingereicht\"]]"
+  },
+  {
+   "document_type": "Aufgabe",
+   "label": "Zu erledigen",
+   "quick_list_filter": "[[\"Aufgabe\",\"status\",\"=\",\"zu erledigen\"]]"
+  },
+  {
+   "document_type": "Aufgabe",
+   "label": "In Arbeit",
+   "quick_list_filter": "[[\"Aufgabe\",\"status\",\"=\",\"in arbeit\"]]"
+  },
+  {
+   "document_type": "Aufgabe",
+   "label": "Überfällige Aufgaben",
+   "quick_list_filter": "[[\"Aufgabe\",\"status\",\"in\",[\"zu erledigen\",\"in arbeit\"]],[\"Aufgabe\",\"deadline\",\"<\",\"Today\"]]"
+  },
+  {
+   "document_type": "Aufgabe",
+   "label": "Heute fällige Aufgaben",
+   "quick_list_filter": "[[\"Aufgabe\",\"status\",\"in\",[\"zu erledigen\",\"in arbeit\"]],[\"Aufgabe\",\"deadline\",\"=\",\"Today\"]]"
+  }
+ ],
+ "roles": [
+  {
+   "role": "Aufgabeneinreicher"
+  },
+  {
+   "role": "Aufgabenbearbeiter"
+  },
+  {
+   "role": "Aufgabenplaner"
+  }
+ ],
+ "sequence_id": 15.0,
+ "shortcuts": [
+  {
+   "doc_view": "List",
+   "label": "Aufgaben",
+   "link_to": "Aufgabe",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "New",
+   "label": "Neue Aufgabe",
+   "link_to": "Aufgabe",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "List",
+   "label": "Einsatzobjekte",
+   "link_to": "Einsatzobjekt",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "List",
+   "label": "Wiederkehrende Aufgaben",
+   "link_to": "Wiederkehrende Aufgabe",
+   "type": "DocType"
+  }
+ ],
+ "title": "Aufgabenplanung",
+ "type": "Workspace"
+}

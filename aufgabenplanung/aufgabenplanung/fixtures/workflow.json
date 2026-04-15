@@ -1,0 +1,124 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow",
+  "document_type": "Aufgabe",
+  "is_active": 1,
+  "modified": "2026-04-15 00:00:00",
+  "name": "Aufgabe Workflow",
+  "override_status": 0,
+  "send_email_alert": 0,
+  "states": [
+   {
+    "allow_edit": "All",
+    "doc_status": "0",
+    "is_optional_state": 0,
+    "state": "eingereicht"
+   },
+   {
+    "allow_edit": "All",
+    "doc_status": "0",
+    "is_optional_state": 0,
+    "state": "zu erledigen"
+   },
+   {
+    "allow_edit": "All",
+    "doc_status": "0",
+    "is_optional_state": 0,
+    "state": "in arbeit"
+   },
+   {
+    "allow_edit": "All",
+    "doc_status": "0",
+    "is_optional_state": 0,
+    "state": "erledigt"
+   },
+   {
+    "allow_edit": "All",
+    "doc_status": "0",
+    "is_optional_state": 1,
+    "state": "abgelehnt"
+   },
+   {
+    "allow_edit": "All",
+    "doc_status": "0",
+    "is_optional_state": 1,
+    "state": "archiviert"
+   }
+  ],
+  "transitions": [
+   {
+    "action": "Freigeben",
+    "allow_self_approval": 1,
+    "allowed": "Aufgabenplaner",
+    "next_state": "zu erledigen",
+    "state": "eingereicht"
+   },
+   {
+    "action": "Ablehnen",
+    "allow_self_approval": 1,
+    "allowed": "Aufgabenplaner",
+    "next_state": "abgelehnt",
+    "state": "eingereicht"
+   },
+   {
+    "action": "In Arbeit nehmen",
+    "allow_self_approval": 1,
+    "allowed": "Aufgabenbearbeiter",
+    "next_state": "in arbeit",
+    "state": "zu erledigen"
+   },
+   {
+    "action": "Direkt erledigen",
+    "allow_self_approval": 1,
+    "allowed": "Aufgabenbearbeiter",
+    "next_state": "erledigt",
+    "state": "zu erledigen"
+   },
+   {
+    "action": "Erledigen",
+    "allow_self_approval": 1,
+    "allowed": "Aufgabenbearbeiter",
+    "next_state": "erledigt",
+    "state": "in arbeit"
+   },
+   {
+    "action": "Archivieren",
+    "allow_self_approval": 1,
+    "allowed": "Aufgabenplaner",
+    "next_state": "archiviert",
+    "state": "eingereicht"
+   },
+   {
+    "action": "Archivieren",
+    "allow_self_approval": 1,
+    "allowed": "Aufgabenplaner",
+    "next_state": "archiviert",
+    "state": "zu erledigen"
+   },
+   {
+    "action": "Archivieren",
+    "allow_self_approval": 1,
+    "allowed": "Aufgabenplaner",
+    "next_state": "archiviert",
+    "state": "in arbeit"
+   },
+   {
+    "action": "Archivieren",
+    "allow_self_approval": 1,
+    "allowed": "Aufgabenplaner",
+    "next_state": "archiviert",
+    "state": "erledigt"
+   },
+   {
+    "action": "Archivieren",
+    "allow_self_approval": 1,
+    "allowed": "Aufgabenplaner",
+    "next_state": "archiviert",
+    "state": "abgelehnt"
+   }
+  ],
+  "workflow_name": "Aufgabe Workflow",
+  "workflow_state_field": "status"
+ }
+]

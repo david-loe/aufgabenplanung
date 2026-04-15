@@ -1,0 +1,44 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-15 00:00:00",
+  "name": "Freigeben",
+  "workflow_action_name": "Freigeben"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-15 00:00:00",
+  "name": "Ablehnen",
+  "workflow_action_name": "Ablehnen"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-15 00:00:00",
+  "name": "In Arbeit nehmen",
+  "workflow_action_name": "In Arbeit nehmen"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-15 00:00:00",
+  "name": "Direkt erledigen",
+  "workflow_action_name": "Direkt erledigen"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-15 00:00:00",
+  "name": "Erledigen",
+  "workflow_action_name": "Erledigen"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-15 00:00:00",
+  "name": "Archivieren",
+  "workflow_action_name": "Archivieren"
+ }
+]

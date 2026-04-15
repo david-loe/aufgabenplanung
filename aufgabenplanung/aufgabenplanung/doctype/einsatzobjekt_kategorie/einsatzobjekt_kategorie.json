@@ -1,0 +1,53 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:bezeichnung",
+ "creation": "2026-04-15 00:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "bezeichnung"
+ ],
+ "fields": [
+  {
+   "fieldname": "bezeichnung",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Bezeichnung",
+   "reqd": 1,
+   "unique": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-15 00:00:00",
+ "modified_by": "Administrator",
+ "module": "Aufgabenplanung",
+ "name": "Einsatzobjekt Kategorie",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Aufgabenplaner",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Aufgabeneinreicher",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Aufgabenbearbeiter",
+   "select": 1
+  }
+ ],
+ "sort_field": "bezeichnung",
+ "sort_order": "ASC",
+ "states": []
+}

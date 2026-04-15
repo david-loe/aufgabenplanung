@@ -1,0 +1,19 @@
+{
+ "creation": "2026-04-15 00:00:00",
+ "doctype": "Number Card",
+ "document_type": "Aufgabe",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[]",
+ "function": "Count",
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Erledigt diese Woche",
+ "method": "aufgabenplanung.dashboard.get_erledigt_diese_woche",
+ "modified": "2026-04-15 00:00:00",
+ "modified_by": "Administrator",
+ "module": "Aufgabenplanung",
+ "name": "erledigt_diese_woche",
+ "owner": "Administrator",
+ "show_percentage_stats": 0,
+ "type": "Custom"
+}

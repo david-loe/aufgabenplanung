@@ -1,0 +1,19 @@
+{
+ "creation": "2026-04-15 00:00:00",
+ "doctype": "Number Card",
+ "document_type": "Aufgabe",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[]",
+ "function": "Count",
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Meine heute fälligen Aufgaben",
+ "method": "aufgabenplanung.dashboard.get_meine_heute_faelligen_aufgaben",
+ "modified": "2026-04-15 00:00:00",
+ "modified_by": "Administrator",
+ "module": "Aufgabenplanung",
+ "name": "meine_heute_faelligen_aufgaben",
+ "owner": "Administrator",
+ "show_percentage_stats": 0,
+ "type": "Custom"
+}
